@@ -1,0 +1,8 @@
+torch
+numpy
+xarray
+cfgrib
+eccodes
+s3fs
+matplotlib
+scipy
